@@ -1,16 +1,97 @@
-# React + Vite
+# ReactJS API Integration Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Deskripsi Project
 
-Currently, two official plugins are available:
+Project ini merupakan mini dashboard berbasis ReactJS yang terintegrasi dengan Public API menggunakan Axios dan Tailwind CSS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Aplikasi ini dibuat untuk memenuhi tugas mata kuliah Algoritma Pemrograman dan Struktur Data dengan topik Integrasi API Backend pada ReactJS.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Fitur Aplikasi
 
-## Expanding the ESLint configuration
+- Mengambil data dari Public API
+- Menampilkan data dalam bentuk card/grid
+- Fitur pencarian makanan
+- Filter berdasarkan kategori makanan
+- Loading spinner saat proses fetch data
+- Error handling jika API gagal diakses
+- Responsive design untuk desktop dan mobile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Teknologi yang Digunakan
+
+- ReactJS
+- Vite
+- Axios
+- Tailwind CSS
+- TheMealDB API
+
+---
+
+## API yang Digunakan
+
+### Categories API
+```txt
+https://www.themealdb.com/api/json/v1/1/categories.php
+```
+
+### Meals by Category API
+```txt
+https://www.themealdb.com/api/json/v1/1/filter.php?c=Seafood
+```
+
+---
+
+## Cara Menjalankan Project
+
+Clone repository:
+
+```bash
+git clone https://github.com/SannyDermawan/react-api-dashboard.git
+```
+
+Masuk ke folder project:
+
+```bash
+cd react-api-dashboard
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Menjalankan project:
+
+```bash
+npm run dev
+```
+
+---
+
+## Deployment
+
+Project berhasil di-deploy menggunakan Vercel.
+
+Link deployment:
+```txt
+https://react-api-dashboard-blond.vercel.app/
+```
+
+---
+
+## Screenshot Project
+
+<img width="1896" height="909" alt="image" src="https://github.com/user-attachments/assets/f71199ff-9268-428f-ae46-e8fff6543e30" />
+
+
+---
+
+## Identitas Mahasiswa
+
+Nama:Sanny Dermawan
+Mata Kuliah: Algoritma Pemrograman dan Struktur Data  
+Topik: Integrasi API Backend dengan ReactJS
